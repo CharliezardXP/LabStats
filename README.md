@@ -19,7 +19,7 @@ A Discord bot that keeps track of your server, plus a pink dashboard that shows 
 - Lab Stats **never saves what people write.** It only saves where and when a message was sent.
 - The bot only needs two permissions: **View Channels** and **Read Message History.** It can't post, delete, kick or ban.
 - All data stays in one local file, `stats.db`. Nothing goes to other servers or companies.
-- Read the full [Privacy Policy](PRIVACY.md) and [Terms of Service](https://claude.ai/artifact/DVJg1WS8P768gqwjCLrGPu).
+- Read the full [Privacy Policy](PRIVACY.md) and [Terms of Service](TERMS.md).
 
 ## How it works
 
