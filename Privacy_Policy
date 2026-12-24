@@ -1,0 +1,58 @@
+Privacy Policy: Lab Stats
+
+Last updated: 24 December 2026 · Team Vexa
+
+Short version
+
+Lab Stats saves who joins and leaves a server, and when and where messages are sent. It never saves what anyone writes.
+
+The data stays on a small home server in the Netherlands. It isn’t shared with anyone and it’s never sold. Team Vexa runs Lab Stats.
+
+What Lab Stats saves
+
+Lab Stats saves the data below so it can show charts about the server: how many members it has over time, how many people join and leave, and which channels are most active.
+
+What	When it’s saved	Why
+Your Discord user ID and username	When you join or leave the server	To count joins and leaves
+The time you joined or left	When you join or leave the server	To show joins and leaves over time
+A list of current members (user ID and username)	When the bot starts	To spot who joined or left while the bot was offline
+Your user ID, the message ID, the channel and the time	When you send a message	To count messages per channel and per hour
+The total member count	Every hour	To show the member count over time
+When the bot was last online	Every 30 seconds	To show if the bot is online
+
+Discord user IDs and usernames count as personal data. The legal basis for saving them is legitimate interest: running simple statistics for the server.
+
+What’s never saved
+What you write in your messages
+Pictures, files or links you send
+Direct messages
+Anything from voice channels
+Your email address, phone number or IP address
+Messages from other bots
+Where it’s stored and who can see it
+The data is stored in a database file on a Raspberry Pi, a small home server in the Netherlands.
+The stats dashboard only works on the home network. It isn’t on the internet.
+Only Team Vexa can see the data.
+The data is never sold, shared with other companies or used for ads.
+How long it’s kept
+
+The data is kept until you ask for it to be deleted, or until Lab Stats is shut down. Then it’s deleted.
+
+Removing Lab Stats from a server doesn’t delete its data by itself. Ask Team Vexa to delete it (see Contact).
+
+Your rights
+
+Under the GDPR, the EU privacy law, you can ask Team Vexa to:
+
+show you what data Lab Stats has about you
+fix data that’s wrong
+delete your data
+stop saving data about you
+
+Send your request to teamvexa@proton.me with your Discord username. You’ll get an answer within one month.
+
+Not happy with the answer? You can file a complaint with the Dutch privacy authority, the Autoriteit Persoonsgegevens.
+
+Changes and contact
+This policy can change. The date at the top shows the latest version. Big changes get posted in #announcements on the Vexa’s Lab Discord server.
+Questions: email teamvexa@proton.me, or send Vexa a message on Discord.
